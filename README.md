@@ -1,3 +1,5 @@
+
+
 # 3 种 WebRTC 混合本地视频流方案
 
 ## 背景
@@ -92,7 +94,7 @@ MediaStreamTrackGenerator 可以创建一个 WritableStream，generator 也可�
 - 生成两路流的 processor
 - 将两路流 readable 的数据传输给 Worker
 - 将两路流的 videoFrame 绘制在 Canvas 上
-- 从 Canvas 获取最新的 videoFrame 生成最终的视频流
+- 使用 MediaStreamTrackGenerator 生成最终的视频流
 - 传输视频流...
 
 ![07.png](./assets/07.png)
